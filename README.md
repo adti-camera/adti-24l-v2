@@ -4,11 +4,6 @@ The ADTi 24L V2 is described by ADTi as the third generation of its 24MP APS-C d
 
 Official product page: [https://www.adti.camera/products/adti-24mp-24l-v2-surveyor-lite-drone-mapping-cameras](https://www.adti.camera/products/adti-24mp-24l-v2-surveyor-lite-drone-mapping-cameras)
 
-> This documentation set is prepared from the official ADTi product
-> page above. Anything the page does not state is marked as not
-> specified / to confirm in the specifications — verify against your
-> unit's user manual before integration or flight.
-
 ## Highlights
 
 - 24MP APS-C Sony CMOS sensor
@@ -45,6 +40,3 @@ Set parameters with the buttons on the ADTi control screen.
 - [Camera Assistant software](software/README.md)
 - [Documentation history](CHANGELOG.md)
 
-## Notes
-
-- Trigger wiring/pins, geotagging/POS requirement, lens options, QGC/RTSP support and Camera Assistant support are not specified on the page; 'PIX4' wording on the page is reproduced as-is and should be confirmed (PX4?).
